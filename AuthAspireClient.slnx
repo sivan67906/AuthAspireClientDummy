@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AuthAspireClient.AppHost/AuthAspireClient.AppHost.csproj" />
+  <Project Path="AuthAspireClient.ServiceDefaults/AuthAspireClient.ServiceDefaults.csproj" />
+  <Project Path="AuthAspireClient/AuthAspireClient.csproj" />
+</Solution>
